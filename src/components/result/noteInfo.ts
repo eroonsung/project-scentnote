@@ -1,6 +1,8 @@
 import type { FamilyId, NoteItem, Perfume } from '../../types'
 
 export const INTENSITY_KO = { light: '가벼움', medium: '보통', strong: '진함' } as const
+/** 카드 앞면 강도 문구 (뒷면 농도 칩의 INTENSITY_KO와 같은 intensity 값) */
+export const INTENSITY_FRONT_KO = { light: '가벼운 향', medium: '보통 향', strong: '진한 향' } as const
 export const POLARIZING_KO = { low: '호불호 적음', mid: '호불호 보통', high: '호불호 있음' } as const
 
 export interface TierInfo {
